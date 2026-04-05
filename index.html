@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="lt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <title>RSA šifravimo ir dešifravimo sistema</title>
+  </head>
+  <body>
+    <div class="container">
+      <h1>RSA šifravimo ir dešifravimo sistema</h1>
+
+      <div class="form-group">
+        <label for="p">Pirminis skaičius p:</label>
+        <input type="number" id="p" />
+      </div>
+
+      <div class="form-group">
+        <label for="q">Pirminis skaičius q:</label>
+        <input type="number" id="q" />
+      </div>
+
+      <div class="form-group">
+        <label for="inputText">Pradinis tekstas:</label>
+        <textarea id="inputText" rows="5"></textarea>
+      </div>
+
+      <div class="form-group button-group">
+        <button id="encryptButton">Šifruoti</button>
+        <button id="decryptButton">Dešifruoti</button>
+        <button id="saveButton">Išsaugoti į .txt</button>
+      </div>
+
+      <div class="form-group file-group">
+        <label for="fileInput">Įkelti .txt failą:</label>
+        <input type="file" id="fileInput" accept=".txt" />
+      </div>
+
+      <div class="form-group">
+        <label for="publicKeyOutput">Viešasis raktas:</label>
+        <textarea id="publicKeyOutput" rows="3" readonly></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="privateKeyOutput">Privatus raktas:</label>
+        <textarea id="privateKeyOutput" rows="3" readonly></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="encryptedOutput">Užšifruotas tekstsas:</label>
+        <textarea id="encryptedOutput" rows="5" readonly></textarea>
+      </div>
+
+      <div class="form-group">
+        <label for="decryptedOutput">Dešifruotas tekstsas:</label>
+        <textarea id="decryptedOutput" rows="5" readonly></textarea>
+      </div>
+    </div>
+    <script src="scripts.js"></script>
+  </body>
+</html>
